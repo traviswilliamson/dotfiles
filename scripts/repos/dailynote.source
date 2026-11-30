@@ -83,9 +83,7 @@ dailynote() {
     if [[ $longDay == Monday ]]; then
         read -r -d '' daySpecific << EOV
 \n- [ ] *GLORY*!
-- [ ] Fill out scorecard
 - [ ] Standup
-- [ ] Scorecard
 EOV
     elif [[ $longDay == Tuesday ]]; then
         read -r -d '' daySpecific << EOV
